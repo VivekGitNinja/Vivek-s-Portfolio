@@ -13,8 +13,8 @@
 ## Roles
 
 - Developer Relations (DevRel) Manager at DevNovate Technologies (remote)
-- Software Development Intern at Techxoetic LLC, Dubai (remote)
-- Founder of NX-913 — Event & Hackathon Management Platform (https://nx-913.com)
+- Software Development Intern at Techxoetic, Dubai (remote, Jul-Sep 2026)
+- Founder of NX-913 — Event & Hackathon Management Platform used by 2,146 users (https://nx-913.com)
 - Chapter President of HackWithIndia NIET (700+ member developer community)
 - B.Tech Computer Science Engineering, Noida Institute of Engineering & Technology (2023–2027)
 
@@ -24,7 +24,7 @@ Full-stack development (Next.js, TypeScript, Node.js, Express.js, MongoDB, Redis
 
 ## Key Projects
 
-- NX-913 Platform — full-stack hackathon and event management platform (Next.js, TypeScript, Node.js, MongoDB, Redis, BullMQ, Gemini API)
+- NX-913 Platform — full-stack hackathon and event management platform used by 2,146 users (Next.js, TypeScript, Node.js, MongoDB, Redis, BullMQ, Gemini API, Razorpay, RAG)
 - DispatchDesk — AI-powered sales inbox router (Python, FastAPI, Gemini, Docker)
 - Veda-AI — academic assessment platform
 - Multi-Disease Prediction System — ML medical diagnosis assistant (scikit-learn, Streamlit)
