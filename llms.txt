@@ -37,3 +37,9 @@ Full-stack development (Next.js, TypeScript, Node.js, Express.js, MongoDB, Redis
 - X (Twitter): https://x.com/_vivek_33/
 - Instagram: https://www.instagram.com/_.vivek_33/
 - NX-913: https://nx-913.com
+
+## Pages
+
+- About Vivek Kumar Verma: https://vivekverma.dev/about/
+- Projects by Vivek Kumar Verma: https://vivekverma.dev/projects/
+- NX-913 by Vivek Kumar Verma: https://vivekverma.dev/nx-913/
