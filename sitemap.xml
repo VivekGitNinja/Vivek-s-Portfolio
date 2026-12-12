@@ -1,27 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://vivekverma.dev/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://vivekverma.dev/assets/Vivek.jpeg</image:loc>
-      <image:title>Vivek Kumar Verma - Developer Relations Manager &amp; Full-Stack AI Engineer</image:title>
-      <image:caption>Official portrait of Vivek Kumar Verma</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://vivekverma.dev/assets/project_nx913.jpg</image:loc>
-      <image:title>NX-913 Event &amp; Hackathon Management Platform</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://vivekverma.dev/assets/project_veda_ai.jpg</image:loc>
-      <image:title>Veda-AI Academic Assessment Platform</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://vivekverma.dev/assets/project_tradejack.jpg</image:loc>
-      <image:title>TradeJack Trading Terminal Interface</image:title>
-    </image:image>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://vivekverma.dev/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <image:image><image:loc>https://vivekverma.dev/assets/Vivek.jpeg</image:loc><image:title>Vivek Kumar Verma - Founder of NX-913, DevRel Manager &amp; Full-Stack AI Engineer</image:title></image:image></url>
+  <url><loc>https://vivekverma.dev/about/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://vivekverma.dev/projects/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://vivekverma.dev/nx-913/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 </urlset>
