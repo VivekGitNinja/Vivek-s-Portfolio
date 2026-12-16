@@ -274,6 +274,8 @@ if (form) {
 }
 
 const paths = {
+  IBVAP: "projects/ibvap/index.html",
+  MediAI: "projects/medical-diagnosis-using-ai-main/index.html",
   "NX-913": "nx-913/index.html",
   "Speed Formula": "projects/speed-formula/index.html",
   "Veda AI": "projects/veda-ai/index.html",
@@ -864,8 +866,9 @@ if ($("#cloud")) {
     listings.forEach((a) => a.removeAttribute("aria-current"));
     item.setAttribute("aria-current", "true");
     const image = new Image();
-    image.alt = label.textContent = item.lastChild.textContent;
+    image.alt = label.textContent = item.lastChild.textContent.trim();
     screen.href = $(".caption a").href = item.href;
+    $(".caption .visit").href = item.dataset.live;
     image.src = item.dataset.img;
     screen.replaceChildren(image);
     if (!paused)
@@ -880,11 +883,12 @@ if ($("#cloud")) {
   listings[0].setAttribute("aria-current", "true");
   listings.forEach((item) => {
     item.onmouseenter = () => {
-      if (matchMedia("(hover:hover)").matches) project(item);
+      if (matchMedia("(hover:hover) and (min-width:651px)").matches)
+        project(item);
     };
     item.onfocus = () => project(item);
     item.onclick = (e) => {
-      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.detail === 0) return;
       e.preventDefault();
       project(item);
     };

@@ -52,14 +52,20 @@ const home = read("index.html"),
   projects = read("projects/index.html");
 const featured = [
   "nx-913/index.html",
+  "projects/lyra/index.html",
   "projects/dispatchdesk-sales-inbox-router/index.html",
   "projects/automobile-showroom/index.html",
   "projects/medical-diagnosis-using-ai-main/index.html",
-  "projects/veda-ai/index.html",
+  "projects/ibvap/index.html",
+  "projects/sentinelai/index.html",
   "projects/bill-splitter/index.html",
-  "projects/lyra/index.html",
-  "projects/speed-formula/index.html",
+  "projects/cricket-legends-hub/index.html",
   "projects/airwise/index.html",
+  "projects/speed-formula/index.html",
+  "projects/trap-ui/index.html",
+  "projects/tradejack/index.html",
+  "projects/movie-buff-central/index.html",
+  "projects/faculty-book-system/index.html",
 ];
 assert.deepEqual(
   [...home.matchAll(/href="([^"]+)"\s+data-img=/g)].map((m) => m[1]),
@@ -118,7 +124,9 @@ for (const root of [
     s = read(file);
   if (root === "nx-913" || root.startsWith("projects/")) {
     assert.ok(s.includes('href="#case-study"'), file);
-    const diagram = s.split(/<ol aria-label="(?:Architecture|User flow)">/)[1]?.split("</ol>")[0];
+    const diagram = s
+      .split(/<ol aria-label="(?:Architecture|User flow)">/)[1]
+      ?.split("</ol>")[0];
     assert.equal(diagram?.match(/<li>/g)?.length, 4, file);
   }
   for (let [, link] of s.matchAll(/(?:href|src)="([^"]+)"/g)) {
@@ -140,3 +148,26 @@ console.log(
     cases.length +
     " assistant checks passed.",
 );
+assert(home.includes("https://zcal.co/ivermaviv1/30min"));
+const catalog = [
+  ...home.matchAll(/data-img="assets\/([^"]+)"\s+data-live="([^"]+)"/g),
+];
+assert.equal(catalog.length, 15);
+assert.equal(new Set(catalog.map((m) => m[1])).size, 15);
+for (const [i, [, shot, url]] of catalog.entries()) {
+  const page = read(featured[i]);
+  assert(page.includes('data-shot="' + shot + '"'), shot);
+  assert(page.includes('href="' + url + '"'), url);
+  assert(page.includes("assets/" + shot + '"'), shot);
+}
+const sitemap = read("sitemap.xml");
+for (const [, url] of sitemap.matchAll(/<loc>(.*?)<\/loc>/g)) {
+  const page = read(url.replace("https://vivekverma.dev/", "") + "index.html");
+  const schema = JSON.parse(
+    page.match(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/)[1],
+  );
+  assert.equal(schema.url, url);
+  assert(page.includes('href="' + url + '"'));
+  assert(page.includes('name="twitter:card"'));
+  assert(!page.split("</header>")[0].includes("<ellipse"));
+}

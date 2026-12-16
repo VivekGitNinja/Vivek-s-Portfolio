@@ -4128,3 +4128,105 @@ html.still {
   text-decoration: underline;
   color: #bee4ff;
 }
+
+/* Project screening room */
+.logo svg {
+  flex: none;
+  width: 29px;
+  height: 29px;
+  transform: none;
+  animation: none;
+}
+.logo:hover svg {
+  filter: drop-shadow(0 0 8px #abceff88);
+}
+.repo img {
+  filter: none;
+  aspect-ratio: 16/9;
+  object-fit: contain;
+}
+.catalog a {
+  min-height: 36px;
+  padding-block: 8px;
+}
+.caption {
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.caption span {
+  margin-right: auto;
+}
+.caption .visit {
+  color: #beddff;
+}
+#contact .zcal {
+  margin: 18px 0 10px;
+  background: #d5eaff;
+  color: #0b1724;
+}
+#contact .backup {
+  color: #b1c0cd;
+  font-size: 14px;
+  line-height: 1.55;
+  max-width: 38ch;
+}
+@media (min-width: 651px) {
+  .exhibition {
+    align-items: start;
+  }
+  .projector {
+    position: sticky;
+    top: clamp(92px, 15vh, 165px);
+    width: 100%;
+  }
+}
+@media (max-width: 650px) {
+  body {
+    overflow-x: clip;
+  }
+  .exhibition {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+  .projector {
+    grid-row: 1;
+    position: sticky;
+    top: 67px;
+    z-index: 2;
+    background: #090e13;
+    padding-block: 10px;
+    box-shadow: 0 8px 16px #070d14ce;
+  }
+  .projector::before {
+    inset: 0;
+  }
+  .catalog {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 12px;
+  }
+  .catalog a {
+    font-size: 10px;
+    min-height: 44px;
+    line-height: 1.4;
+    scroll-margin-top: calc(51vw + 175px);
+  }
+  .catalog a[aria-current] {
+    border-color: #bedfff;
+  }
+  .caption {
+    gap: 10px;
+    font-size: 11px;
+  }
+  .caption span {
+    flex-basis: 100%;
+  }
+  .caption a {
+    font-size: 11px;
+  }
+  .logo svg {
+    width: 22px;
+    height: 22px;
+  }
+}
