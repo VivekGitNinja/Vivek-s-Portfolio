@@ -1,74 +1,49 @@
-# Vivek Kumar Verma
-**Full-Stack Architect | Backend Systems | DevRel Manager & AI Engineer**
+# Vivek Kumar Verma · Portfolio
 
-> Architecting high-performance web platforms, asynchronous backend systems, and AI-driven workflows. Currently building **NX-913** (AI hackathon infrastructure) and leading a 700+ member developer community as **Chapter President at HackWithIndia NIET**.
+This copy runs on the local machine. No GitHub write or deployment is required. The prepared Mac folder includes the model and native runtime. Double-click Start-local.command to restart it when needed, then visit http://127.0.0.1:4173/. Stop it with Ctrl+C in the server terminal.
 
-[![Website](https://img.shields.io/badge/Website-vivekverma.dev-00f2fe?style=for-the-badge&logo=googlechrome&logoColor=black)](https://vivekverma.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vivekumarverma)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VivekGitNinja)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vkumarverma670@gmail.com)
+## Running the portable source ZIP
 
----
+The source archive excludes node_modules and the 1.12 GB model. With Node.js 22 or newer installed, run these commands from the unzipped portfolio folder.
 
-### 🛠 Tech Stack & Arsenal
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,py,js,ts,c,react,nextjs,html,css,bootstrap,tailwind" alt="Languages and Frontend" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis,git,github,postman,vscode,docker,vercel" alt="Backend, Database, and Tools" />
-</p>
-
-```yaml
-Languages:       Java, Python, JavaScript, TypeScript, C
-Frontend:        React.js, Next.js 15, HTML5, CSS3, Bootstrap, Tailwind CSS, Responsive Web Design
-Backend:         Node.js, Express.js, REST APIs, RBAC Authentication, API Integration, Testing, Debugging
-Database/Tools:  MongoDB, MySQL, Redis, BullMQ, Git, GitHub, Postman, VS Code, XAMPP, Docker, Vercel
-AI/ML:           scikit-learn, Streamlit, Google Gemini API, Retrieval Augmented Generation (RAG), Prompt Engineering
-CS Fundamentals: Data Structures & Algorithms (DSA), OOP, DBMS, Operating Systems
+```sh
+npm ci
+node download-model.mjs
+npm start
 ```
 
----
+The downloader fetches [Qwen2.5 1.5B Instruct Q4_K_M](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) and checks SHA-256. Re-run it to resume an interrupted transfer. For a CPU-only build, install CMake and a C++ toolchain and run `CPU_ONLY=1 npm start`. Use `PORT` to choose another localhost port. Run `npm test` to validate page links, technology filters and retrieval.
 
-### 🚀 Flagship Architectures
+## Ask AI
 
-#### 🌟 [NX-913 Platform](https://nx-913.com) | *AI Hackathon Infrastructure*  
-Built a production-grade event platform handling registrations, multi-tier RBAC admin approvals, certificate generation, and an AI assistant.  
-`Next.js 15` `TypeScript` `Node.js` `Redis` `BullMQ` `Gemini 1.5 RAG`  
-🔗 **Live App**: [nx-913.com](https://nx-913.com) | 💻 **Repo**: [github.com/VivekGitNinja/NX-913](https://github.com/VivekGitNinja/NX-913)
+The snapshot covers all 30 repositories public on [VivekGitNinja](https://github.com/VivekGitNinja) when the index was built, including supporting materials, forks and empty entries. The 219 source records combine personal profile facts, project summaries and selected sections of public READMEs. They do not cover every source file or private project. Edit knowledge.js to update the snapshot and restart the server. There is no automatic GitHub sync.
 
-#### 🎓 [Veda-AI Platform](https://veda-ai-frontend-liard.vercel.app) | *Async AI Academic Assessment Creator*  
-Designed an asynchronous AI workflow with prompt-based paper generation, PDF export, queue workers, and real-time WebSocket progress telemetry.  
-`Next.js 16` `Express TS` `MongoDB` `Redis` `BullMQ` `Gemini RAG` `WebSockets`  
-🔗 **Live App**: [veda-ai-frontend-liard.vercel.app](https://veda-ai-frontend-liard.vercel.app) | 💻 **Repo**: [github.com/VivekGitNinja/Veda-AI](https://github.com/VivekGitNinja/Veda-AI)
+retrieve.js scores terms against these records, recognizes project names and uses the previous project for short follow-ups. server.mjs retrieves the evidence again on the server and passes it to local Qwen via node-llama-cpp. The answer includes clickable references in the browser. Verify claims against the sources. No conversation database or external AI API is used. The browser keeps messages only until cleared or reloaded.
 
-#### 🧠 [DiseaseAI Predictor](https://github.com/VivekGitNinja/Medical-Diagnosis-using-Ai-main) | *ML Diagnostic Engine*  
-Machine learning inference engine for early risk prediction of diabetes, heart disease, and Parkinson’s with a real-time Streamlit UI.  
-`Python` `scikit-learn` `Streamlit`  
-💻 **Repo**: [github.com/VivekGitNinja/Medical-Diagnosis-using-Ai-main](https://github.com/VivekGitNinja/Medical-Diagnosis-using-Ai-main)
+Static hosting supports browsing and source search. Running generative answers publicly requires an inference backend. The included server listens on loopback only. During model startup, queue overflow or an error, the chat shows matching source excerpts. Keep model files, node_modules and any credentials out of public hosting.
 
----
+## Editing
 
-### 📈 System Metrics & Profile Activity
-*Live statistics and contribution telemetry pulled dynamically via GitHub's API.*
+- Edit index.html, about/index.html, projects/index.html, nx-913/index.html and the individual projects/*/index.html pages. Update knowledge.js when facts change.
+- script.js handles navigation, the gallery, project search, the team enquiry form and the assistant. Ctrl/Cmd + K opens quick search.
+- style.css defines a single architectural gallery design, breakpoints and reduced-motion behavior.
+- The nine service offerings are proposals based on portfolio work. Review deliverables and availability with the team before publishing.
+- Meeting requests use a private email draft. Visitors choose Gmail or their email app and send the draft themselves. The site stores no enquiries and exposes no calendar or public booking endpoint. Confirm the proposed time by replying and sending a calendar invite manually.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VivekGitNinja&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_color=30363d" height="150" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=VivekGitNinja&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=c9d1d9&sideLabels=c9d1d9&dates=8b949e&currStreakNum=58a6ff" height="150" alt="GitHub Streak" />
-</p>
+## Image provenance
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VivekGitNinja&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="140" alt="Top Languages" />
-  <img src="https://github-profile-trophy.vercel.app/?username=VivekGitNinja&theme=onedark&no-frame=true&no-bg=true&margin-w=15&row=1&column=4" height="140" alt="GitHub Trophies" />
-</p>
+The portrait is the live site’s assets/Vivek1.jpeg. The architectural background atrium.webp is original AI-generated scenery. Canvas renders seven interactive particle sculptures, rotating every six seconds while the gallery is visible. Swipe the particles to advance the animation manually. Use the motion control to pause. The project list below previews nine real screenshots. Medical Diagnosis shows the Streamlit interface rendered locally from the repository’s app.py with the original default fields. Inference and external API calls were excluded during capture. All project images are real captures. Browser captures came from Apex Luxury Automobiles, NX-913, Veda AI, Speed Formula, Lyra, AirWise, Cricket Legends Hub, Movie Buff Central and Libra, linked on the corresponding pages. DispatchDesk and Bill Splitter use the repository screenshots [dashboard](https://github.com/VivekGitNinja/dispatchdesk-sales-inbox-router/blob/master/docs/screenshots/dashboard.png) and [home](https://github.com/VivekGitNinja/bill-splitter/blob/main/docs/screenshots/01-home-dashboard.png). Project views without a verified screenshot use text and links.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VivekGitNinja&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
-</p>
+Fonts and Lucide icons are bundled with license notices. Technology icons come from Simple Icons. Trademarks belong to their owners.
 
----
+## Organization marks
 
-<div align="center">
-  <i>“Architecting high-availability platforms, one commit at a time.”</i>
-  <br/><br/>
-  <b>⚡ Open to DevRel | Full-Stack Software Engineering | AI Architect opportunities.</b>
-</div>
+These are local copies of official site graphics, including site icons. They identify the organizations and programs. OpenCode uses the current event mark.
+
+- [devnovate](https://devnovate.co/DEVNOVATE.png)
+- [techxoetic](https://techxoetic.com/wp-content/uploads/2026/02/cropped-Group-1597883194-scaled-1-192x192.jpg)
+- [techsaksham](https://www.techsaksham.org/images/brand/techsaksham-logo.png)
+- [shaastra](https://shaastra.org/favicon.png)
+- [motioncut](https://motioncut.in/wp-content/uploads/2026/02/cropped-MOTIONCUT-FAVICON-192x192.png)
+- [hackwithindia](https://hackwithindia.in/favicon.ico)
+- [opencode](https://events.geekhaven.in/apple-touch-icon.png)

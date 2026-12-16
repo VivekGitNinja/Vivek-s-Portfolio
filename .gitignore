@@ -1,0 +1,9 @@
+node_modules/
+*.gguf
+.env
+*.gguf.part
+
+.inbox/
+.env.*
+.clasp*.json
+.DS_Store

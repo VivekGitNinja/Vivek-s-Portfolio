@@ -26,8 +26,13 @@ Full-stack development (Next.js, TypeScript, Node.js, Express.js, MongoDB, Redis
 
 - NX-913 Platform — full-stack hackathon and event management platform used by 2,146 users (Next.js, TypeScript, Node.js, MongoDB, Redis, BullMQ, Gemini API, Razorpay, RAG)
 - DispatchDesk — AI-powered sales inbox router (Python, FastAPI, Gemini, Docker)
-- Veda-AI — academic assessment platform
-- Multi-Disease Prediction System — ML medical diagnosis assistant (scikit-learn, Streamlit)
+- Automobile Showroom — Apex Luxury Automobiles (Next.js, TypeScript, Three.js, PostgreSQL)
+- Medical Diagnosis — educational multi-disease prediction prototype (scikit-learn, Streamlit)
+- Veda AI — academic assessment platform
+- Bill Splitter — shared expenses with verified payments
+- Lyra — native macOS music interface
+- Speed Formula — cinematic racing showcase
+- AirWise — urban air quality assistant
 
 ## Profiles
 
